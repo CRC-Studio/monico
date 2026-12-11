@@ -1,5 +1,5 @@
 <svg width="180" height="181" viewBox="0 0 180 181" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M160 120.04V140.04H180V160.04H160V180.04H140V160.04H120V140.04H140V120.04H160Z" fill="black"/>
-<path fill-rule="nonzero" clip-rule="evenodd" d="M40 20H120V0H140V20H160V100H140V80H20V140H100V160H0V20H20V0H40V20Z M20 60H140V40H20V60Z" fill="black"/>
+<path d="M40 20H120V0H140V20H160V100H140V80H20V140H100V160H0V20H20V0H40V20Z M20 60H140V40H20V60Z" fill-rule="nonzero" clip-rule="evenodd" fill="black"/>
 <path d="M120 120H100V100H120V120Z" fill="black"/>
 </svg>

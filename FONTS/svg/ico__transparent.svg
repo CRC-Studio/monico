@@ -12,5 +12,5 @@
 <path d="M50 50H30V30H50V50Z" fill="black"/>
 <path d="M90 50H70V30H90V50Z" fill="black"/>
 <path d="M130 50H110V30H130V50Z" fill="black"/>
-<path fill-rule="nonzero" clip-rule="evenodd" d="M160 160H0V0H160V160Z M20 140H140V20H20V140Z" fill="black"/>
+<path d="M160 160H0V0H160V160Z M20 140H140V20H20V140Z" fill-rule="nonzero" clip-rule="evenodd" fill="black"/>
 </svg>

@@ -1,3 +1,6 @@
 <svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M170 110V170H100V110H170ZM60 110V170H10V110H60ZM170 10V70H120V10H170ZM80 10V70H10V10H80Z" stroke="black" stroke-width="20"/>
+<path d="M70 180H0V100H70V180Z M20 160H50V120H20V160Z" fill-rule="nonzero" clip-rule="evenodd" fill="black"/>
+<path d="M180 180H90V100H180V180Z M110 160H160V120H110V160Z" fill-rule="nonzero" clip-rule="evenodd" fill="black"/>
+<path d="M90 80H0V0H90V80Z M20 60H70V20H20V60Z" fill-rule="nonzero" clip-rule="evenodd" fill="black"/>
+<path d="M180 80H110V0H180V80Z M130 60H160V20H130V60Z" fill-rule="nonzero" clip-rule="evenodd" fill="black"/>
 </svg>

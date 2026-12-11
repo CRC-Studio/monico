@@ -1,3 +1,3 @@
 <svg width="160" height="180" viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path fill-rule="nonzero" clip-rule="evenodd" d="M120 20H160V180H0V20H40L60 0H100L120 20Z M20 160H140V40H120V60H40V40H20V160Z M70 40L70 20 90 20 90 40 70 40Z" fill="black"/>
+<path d="M120 20H160V180H0V20H40L60 0H100L120 20Z M20 160H140V40H120V60H40V40H20V160Z M70 40L70 20 90 20 90 40 70 40Z" fill-rule="nonzero" clip-rule="evenodd" fill="black"/>
 </svg>

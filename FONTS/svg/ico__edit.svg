@@ -1,4 +1,4 @@
-<svg width="201" height="201" viewBox="0 0 201 201" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M200.15 180.15H100.15V200.15H200.15V180.15Z" fill="black"/>
-<path d="M186.09 74.27L200.23 60.13L140.1 0L0 140.1L0.21 140.31V200.14H60.04L60.12 200.22L186.08 74.26L186.09 74.27ZM20.21 148.17L140.1 28.28L171.95 60.13L51.93 180.15H20.21V148.17Z" fill="black"/>
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M200 180H100V200H200V180Z" fill="black"/>
+<path d="M200 60L140 0L0 140V200H60L200 60ZM20 148L140 28L172 60L52 180H20V148Z" fill="black"/>
 </svg>

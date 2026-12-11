@@ -1,0 +1,18 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 1.31134e-06L1.31134e-06 30L30 30L30 0L0 1.31134e-06Z" fill="black"/>
+<path d="M0 100L1.31134e-06 130H30L30 100H0Z" fill="black"/>
+<path d="M0 50L1.31134e-06 80H30L30 50H0Z" fill="black"/>
+<path d="M0 150L1.31134e-06 180H30L30 150H0Z" fill="black"/>
+<path d="M50 1.31134e-06V30L80 30V0L50 1.31134e-06Z" fill="black"/>
+<path d="M50 100V130H80V100H50Z" fill="black"/>
+<path d="M50 50V80H80V50H50Z" fill="black"/>
+<path d="M50 150V180H80V150H50Z" fill="black"/>
+<path d="M100 1.31134e-06V30L130 30V0L100 1.31134e-06Z" fill="black"/>
+<path d="M100 100V130H130V100H100Z" fill="black"/>
+<path d="M100 50V80H130V50H100Z" fill="black"/>
+<path d="M100 150V180H130V150H100Z" fill="black"/>
+<path d="M150 1.31134e-06V30L180 30V0L150 1.31134e-06Z" fill="black"/>
+<path d="M150 100V130H180V100H150Z" fill="black"/>
+<path d="M150 50V80H180V50H150Z" fill="black"/>
+<path d="M150 150V180H180V150H150Z" fill="black"/>
+</svg>

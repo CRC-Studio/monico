@@ -1,6 +1,6 @@
 <svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path fill-rule="evenodd" clip-rule="evenodd" d="M100 210H30V130H100V210ZM50 190H80V150H50V190Z" fill="black"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M210 210H120V130H210V210ZM140 190H190V150H140V190Z" fill="black"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M120 110H30V30H120V110ZM50 90H100V50H50V90Z" fill="black"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M210 110H140V30H210V110ZM160 90H190V50H160V90Z" fill="black"/>
+<path d="M100 210H30V130H100V210ZM50 190H80V150H50V190Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+<path d="M210 210H120V130H210V210ZM140 190H190V150H140V190Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+<path d="M120 110H30V30H120V110ZM50 90H100V50H50V90Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+<path d="M210 110H140V30H210V110ZM160 90H190V50H160V90Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
 </svg>
