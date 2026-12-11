@@ -6975,9 +6975,9 @@
     "id": "771:6",
     "svg": "<svg width=\"180\" height=\"180\" viewBox=\"0 0 180 180\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M0 1.31134e-06L1.31134e-06 30L30 30L30 0L0 1.31134e-06Z\" fill=\"black\"/>\n<path d=\"M0 100L1.31134e-06 130H30L30 100H0Z\" fill=\"black\"/>\n<path d=\"M0 50L1.31134e-06 80H30L30 50H0Z\" fill=\"black\"/>\n<path d=\"M0 150L1.31134e-06 180H30L30 150H0Z\" fill=\"black\"/>\n<path d=\"M50 1.31134e-06V30L80 30V0L50 1.31134e-06Z\" fill=\"black\"/>\n<path d=\"M50 100V130H80V100H50Z\" fill=\"black\"/>\n<path d=\"M50 50V80H80V50H50Z\" fill=\"black\"/>\n<path d=\"M50 150V180H80V150H50Z\" fill=\"black\"/>\n<path d=\"M100 1.31134e-06V30L130 30V0L100 1.31134e-06Z\" fill=\"black\"/>\n<path d=\"M100 100V130H130V100H100Z\" fill=\"black\"/>\n<path d=\"M100 50V80H130V50H100Z\" fill=\"black\"/>\n<path d=\"M100 150V180H130V150H100Z\" fill=\"black\"/>\n<path d=\"M150 1.31134e-06V30L180 30V0L150 1.31134e-06Z\" fill=\"black\"/>\n<path d=\"M150 100V130H180V100H150Z\" fill=\"black\"/>\n<path d=\"M150 50V80H180V50H150Z\" fill=\"black\"/>\n<path d=\"M150 150V180H180V150H150Z\" fill=\"black\"/>\n</svg>",
     "svgFile": {},
-    "name": "ico__grid-s",
+    "name": "ico__grid_s",
     "ligature": [
-      "ico__grid-s"
+      "ico__grid_s"
     ],
     "unicode": [
       "ueb45"
@@ -7011,9 +7011,9 @@
     "id": "816:11",
     "svg": "<svg width=\"180\" height=\"180\" viewBox=\"0 0 180 180\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M20 180H0V160H20V180Z\" fill=\"black\"/>\n<path d=\"M60 180H40V160H60V180Z\" fill=\"black\"/>\n<path d=\"M100 180H80V160H100V180Z\" fill=\"black\"/>\n<path d=\"M140 160V180H120V160H140Z\" fill=\"black\"/>\n<path d=\"M180 180H160V160H180V180Z\" fill=\"black\"/>\n<path d=\"M20 140H0V120H20V140Z\" fill=\"black\"/>\n<path d=\"M60 140H40V120H60V140Z\" fill=\"black\"/>\n<path d=\"M100 140H80V120H100V140Z\" fill=\"black\"/>\n<path d=\"M140 140H120V120H140V140Z\" fill=\"black\"/>\n<path d=\"M180 140H160V120H180V140Z\" fill=\"black\"/>\n<path d=\"M20 100H0V80H20V100Z\" fill=\"black\"/>\n<path d=\"M60 100H40V80H60V100Z\" fill=\"black\"/>\n<path d=\"M100 100H80V80H100V100Z\" fill=\"black\"/>\n<path d=\"M140 100H120V80H140V100Z\" fill=\"black\"/>\n<path d=\"M180 100H160V80H180V100Z\" fill=\"black\"/>\n<path d=\"M20 60H0V40H20V60Z\" fill=\"black\"/>\n<path d=\"M60 60H40V40H60V60Z\" fill=\"black\"/>\n<path d=\"M100 60H80V40H100V60Z\" fill=\"black\"/>\n<path d=\"M140 60H120V40H140V60Z\" fill=\"black\"/>\n<path d=\"M180 60H160V40H180V60Z\" fill=\"black\"/>\n<path d=\"M20 20H0V0H20V20Z\" fill=\"black\"/>\n<path d=\"M60 20H40V0H60V20Z\" fill=\"black\"/>\n<path d=\"M100 20H80V0H100V20Z\" fill=\"black\"/>\n<path d=\"M140 20H120V0H140V20Z\" fill=\"black\"/>\n<path d=\"M180 20H160V0H180V20Z\" fill=\"black\"/>\n</svg>",
     "svgFile": {},
-    "name": "ico__grid-s2",
+    "name": "ico__grid_xs",
     "ligature": [
-      "ico__grid-s2"
+      "ico__grid_xs"
     ],
     "unicode": [
       "ueb48"
