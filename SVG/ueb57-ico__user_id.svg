@@ -1,0 +1,6 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M120 150H60V90H120V150ZM80 130H100V110H80V130Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+<path d="M160 140C160 145.523 155.523 150 150 150C144.477 150 140 145.523 140 140C140 134.477 144.477 130 150 130C155.523 130 160 134.477 160 140Z" fill="black"/>
+<path d="M180 110H140V90H180V110Z" fill="black"/>
+<path d="M200 50C211.046 50 220 58.9543 220 70V170C220 181.046 211.046 190 200 190H40C28.9543 190 20 181.046 20 170V70C20 58.9543 28.9543 50 40 50H200ZM40 170H200V70H40V170Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+</svg>
