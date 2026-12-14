@@ -1,0 +1,11 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 180H60V200H0V160H20V180Z" fill="black"/>
+<path d="M200 200H140V180H180V160H200V200Z" fill="black"/>
+<path d="M20 140H0V60H20V140Z" fill="black"/>
+<path d="M80 140H40V60H80V140Z" fill="black"/>
+<path d="M120 140H100V60H120V140Z" fill="black"/>
+<path d="M160 140H140V60H160V140Z" fill="black"/>
+<path d="M200 140H180V60H200V140Z" fill="black"/>
+<path d="M200 40.5H180V20H140V0H200V40.5Z" fill="black"/>
+<path d="M60 20H20V40H0V0H60V20Z" fill="black"/>
+</svg>

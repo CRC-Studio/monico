@@ -1,6 +1,3 @@
 <svg width="160" height="201" viewBox="0 0 160 201" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M160 0V200.02H0V0H160Z" fill="white"/>
-<path d="M120 100.01H40V120.01H120V100.01Z" fill="white"/>
-<path d="M120 60.02H40V80.02H120V60.02Z" fill="white"/>
-<path d="M80 140.03H40V160.03H80V140.03Z" fill="white"/>
+<path d="M160 200.02H0V0H160V200.02Z M40 140.03V160.03H80V140.03H40Z M40 100.01L120 100.01 120 120.01 40 120.01 40 100.01Z M40 60.0195L120 60.0195 120 80.0195 40 80.0195 40 60.0195Z" fill-rule="nonzero" clip-rule="evenodd" fill="black"/>
 </svg>
