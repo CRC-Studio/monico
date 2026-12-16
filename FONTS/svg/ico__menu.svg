@@ -1,5 +1,5 @@
 <svg width="160" height="120" viewBox="0 0 160 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M160 50H0V70H160V50Z" fill="black"/>
-<path d="M160 0H0V20H160V0Z" fill="black"/>
-<path d="M160 100H0V120H160V100Z" fill="black"/>
+<path d="M160 100V120H0V100H160Z" fill="black"/>
+<path d="M160 70H0V50H160V70Z" fill="black"/>
+<path d="M160 20H0V0H160V20Z" fill="black"/>
 </svg>
