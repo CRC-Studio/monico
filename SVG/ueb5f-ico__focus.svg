@@ -1,7 +1,7 @@
 <svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M200 40H140V60H180V100H200V40Z" fill="black"/>
-<path d="M60 140H40V200H100V180H60V140Z" fill="black"/>
-<path d="M200 200L140 200L140 180L180 180L180 140L200 140L200 200Z" fill="black"/>
-<path d="M60 100L40 100L40 40L100 40L100 60L60 60L60 100Z" fill="black"/>
-<circle cx="120" cy="120" r="40" fill="black"/>
+<path d="M60 180H100V200H40V140H60V180Z" fill="black"/>
+<path d="M200 200H140V180H180V140H200V200Z" fill="black"/>
+<path d="M120 80C142.091 80 160 97.9086 160 120C160 142.091 142.091 160 120 160C97.9086 160 80 142.091 80 120C80 97.9086 97.9086 80 120 80Z" fill="black"/>
+<path d="M100 60H60V100H40V40H100V60Z" fill="black"/>
+<path d="M200 100H180V60H140V40H200V100Z" fill="black"/>
 </svg>
