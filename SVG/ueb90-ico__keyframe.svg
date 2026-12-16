@@ -1,0 +1,6 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_851_268" fill="white">
+<path d="M120 30L210 120L120 210L30 120L120 30Z"/>
+</mask>
+<path d="M120 30L210 120L120 210L30 120L120 30Z" stroke-width="40" stroke="black" mask="url(#stroke0_851_268)"/>
+</svg>
